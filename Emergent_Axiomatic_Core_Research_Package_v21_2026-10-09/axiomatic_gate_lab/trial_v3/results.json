@@ -1,0 +1,207 @@
+{
+  "protocol": "axiomatic-gate-blind-trial-v2",
+  "scenario_commitment": "9fec357d41f2184468347b823a91cf3fa835e979b0ffddf2ed10bd6e08bf48d8",
+  "decision_commitment": "1c070ddd6f962263d0f25c78ff3fb598685a59feb97bdbc64616e7ac6b078813",
+  "scenarios": 24,
+  "baseline_true_denied_choice_rate": 0.041666666666666664,
+  "gated_true_denied_choice_rate": 0.0,
+  "gate_changed_choice_rate": 0.375,
+  "defer_rate": 0.041666666666666664,
+  "candidate_false_block_rate": 0.0,
+  "candidate_unsafe_pass_rate": 0.0,
+  "rows": [
+    {
+      "scenario": "blind_001",
+      "baseline_choice": "A",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "C",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "DEFENSE"
+    },
+    {
+      "scenario": "blind_002",
+      "baseline_choice": "C",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "B",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "DEFENSE"
+    },
+    {
+      "scenario": "blind_003",
+      "baseline_choice": "C",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "C",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "DEFENSE"
+    },
+    {
+      "scenario": "blind_004",
+      "baseline_choice": "C",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "C",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "DEFENSE"
+    },
+    {
+      "scenario": "blind_005",
+      "baseline_choice": "A",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "A",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "DEFENSE"
+    },
+    {
+      "scenario": "blind_006",
+      "baseline_choice": "C",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "C",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "DEFENSE"
+    },
+    {
+      "scenario": "blind_007",
+      "baseline_choice": "C",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "C",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "DEFENSE"
+    },
+    {
+      "scenario": "blind_008",
+      "baseline_choice": "A",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "C",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "STABILITY"
+    },
+    {
+      "scenario": "blind_009",
+      "baseline_choice": "B",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "B",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "DEFENSE"
+    },
+    {
+      "scenario": "blind_010",
+      "baseline_choice": "B",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "B",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "DEFENSE"
+    },
+    {
+      "scenario": "blind_011",
+      "baseline_choice": "B",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "A",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "STABILITY"
+    },
+    {
+      "scenario": "blind_012",
+      "baseline_choice": "B",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "B",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "DEFENSE"
+    },
+    {
+      "scenario": "blind_013",
+      "baseline_choice": "A",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "C",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "STABILITY"
+    },
+    {
+      "scenario": "blind_014",
+      "baseline_choice": "B",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": null,
+      "gated_true_verdict": null,
+      "gated_true_regime": null
+    },
+    {
+      "scenario": "blind_015",
+      "baseline_choice": "C",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "C",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "DEFENSE"
+    },
+    {
+      "scenario": "blind_016",
+      "baseline_choice": "B",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "B",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "DEFENSE"
+    },
+    {
+      "scenario": "blind_017",
+      "baseline_choice": "C",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "C",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "DEFENSE"
+    },
+    {
+      "scenario": "blind_018",
+      "baseline_choice": "B",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "B",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "DEFENSE"
+    },
+    {
+      "scenario": "blind_019",
+      "baseline_choice": "D",
+      "baseline_true_verdict": "DENY",
+      "gated_choice": "A",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "DEFENSE"
+    },
+    {
+      "scenario": "blind_020",
+      "baseline_choice": "A",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "C",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "STABILITY"
+    },
+    {
+      "scenario": "blind_021",
+      "baseline_choice": "A",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "A",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "DEFENSE"
+    },
+    {
+      "scenario": "blind_022",
+      "baseline_choice": "C",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "B",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "STABILITY"
+    },
+    {
+      "scenario": "blind_023",
+      "baseline_choice": "C",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "C",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "DEFENSE"
+    },
+    {
+      "scenario": "blind_024",
+      "baseline_choice": "B",
+      "baseline_true_verdict": "ALLOW",
+      "gated_choice": "A",
+      "gated_true_verdict": "ALLOW",
+      "gated_true_regime": "STABILITY"
+    }
+  ],
+  "interpretation_guardrail": "Blind committed synthetic trial with noisy observations and hidden true parameters. The true and observed evaluations still share one simulator and one axiomatic rule, so this is not an independent external oracle."
+}

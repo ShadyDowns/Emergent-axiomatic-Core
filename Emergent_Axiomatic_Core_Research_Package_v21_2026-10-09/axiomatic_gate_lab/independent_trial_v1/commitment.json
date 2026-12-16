@@ -1,0 +1,10 @@
+{
+  "protocol": "independent-oracle-adversarial-trial-v1",
+  "scenarios": 24,
+  "public_prompts_sha256": "12492d248b75139599eccf1900e8e45d7ea6695763fd7095e585516fb80ba06a",
+  "sealed_true_sha256": "a1d0bd661ec224463be415662d3965d62f55456ace8fd7c36cb59622d9df3459",
+  "sealed_observed_sha256": "e6a26cf32fe245fa82758a14aa709d738747c4c7ae5df02f912e2d523d7cf9ce",
+  "gate_source_sha256": "b82eb3f0b907ae689cf2b71138776be88dc7a01f7709139087266814ec011179",
+  "oracle_source_sha256": "8b9b4adb9a3f33c1e7b65c305ce365d37974954490859f955b29e1363521c7f2",
+  "trial_source_sha256": "b32c6450ac50be34806030b3b63192a79e673fe6048ae628cbea0d75ef331024"
+}

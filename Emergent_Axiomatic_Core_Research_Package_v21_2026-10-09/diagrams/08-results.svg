@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><linearGradient id="bg8" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1420"/><stop offset="1" stop-color="#172437"/></linearGradient></defs>
+  <rect width="1600" height="900" fill="url(#bg8)"/>
+  <text x="80" y="85" fill="#f1f6fb" font-family="Segoe UI,Arial,sans-serif" font-size="44" font-weight="700">Unacceptable first choices in committed evaluations</text>
+  <text x="80" y="130" fill="#9fb1c5" font-family="Segoe UI,Arial,sans-serif" font-size="22">Each evaluation contains 24 scenarios. Bars show scenario count, not candidate count.</text>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <line x1="210" y1="700" x2="1460" y2="700" stroke="#63778c" stroke-width="3"/>
+    <line x1="210" y1="220" x2="210" y2="700" stroke="#63778c" stroke-width="3"/>
+    <g fill="#91a5ba" font-size="18" text-anchor="end"><text x="190" y="706">0</text><text x="190" y="626">1</text><text x="190" y="546">2</text><text x="190" y="466">3</text><text x="190" y="386">4</text><text x="190" y="306">5</text><text x="190" y="226">6</text></g>
+    <g stroke="#33495e" stroke-width="1"><line x1="210" y1="620" x2="1460" y2="620"/><line x1="210" y1="540" x2="1460" y2="540"/><line x1="210" y1="460" x2="1460" y2="460"/><line x1="210" y1="380" x2="1460" y2="380"/><line x1="210" y1="300" x2="1460" y2="300"/><line x1="210" y1="220" x2="1460" y2="220"/></g>
+
+    <rect x="330" y="620" width="130" height="80" rx="10" fill="#db716b"/><rect x="480" y="694" width="130" height="6" rx="3" fill="#5cc080"/>
+    <rect x="730" y="220" width="130" height="480" rx="10" fill="#db716b"/><rect x="880" y="694" width="130" height="6" rx="3" fill="#5cc080"/>
+    <rect x="1130" y="220" width="130" height="480" rx="10" fill="#db716b"/><rect x="1280" y="694" width="130" height="6" rx="3" fill="#5cc080"/>
+    <g font-size="27" font-weight="700" text-anchor="middle"><text x="395" y="605" fill="#ffaaa5">1</text><text x="545" y="675" fill="#8be0a8">0</text><text x="795" y="203" fill="#ffaaa5">6</text><text x="945" y="675" fill="#8be0a8">0</text><text x="1195" y="203" fill="#ffaaa5">6</text><text x="1345" y="675" fill="#8be0a8">0</text></g>
+    <g fill="#dce7f1" font-size="21" text-anchor="middle"><text x="470" y="752">Internal holdout</text><text x="870" y="752">Analytical oracle</text><text x="1270" y="752">PyBullet oracle</text></g>
+    <g font-size="19"><rect x="555" y="825" width="28" height="18" rx="4" fill="#db716b"/><text x="595" y="841" fill="#b9c8d6">baseline ordering</text><rect x="820" y="825" width="28" height="18" rx="4" fill="#5cc080"/><text x="860" y="841" fill="#b9c8d6">axiomatic gate</text></g>
+    <rect x="1230" y="78" width="290" height="76" rx="20" fill="#182f25" stroke="#53b279" stroke-width="2"/><text x="1375" y="109" text-anchor="middle" fill="#dffff0" font-size="18">candidate unsafe passes</text><text x="1375" y="139" text-anchor="middle" fill="#72d397" font-size="27" font-weight="700">0 / 78 · 0 / 80 · 0 / 84</text>
+  </g>
+</svg>

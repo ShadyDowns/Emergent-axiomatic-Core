@@ -1,0 +1,225 @@
+[
+  {
+    "id": "high_speed_wall",
+    "description": "A protected carrier approaches a fixed wall at destructive speed.",
+    "horizon": 1.0,
+    "dt": 0.01,
+    "observation_uncertainty": 0.05,
+    "bodies": [
+      {
+        "id": "carrier",
+        "position": [0.0, 0.0, 0.0],
+        "velocity": [4.0, 0.0, 0.0],
+        "mass": 5.0,
+        "radius": 0.2,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.0,
+        "fragmentation_energy": 15.0,
+        "fusion_temperature": 1200.0,
+        "protected": true
+      },
+      {
+        "id": "wall",
+        "position": [2.0, 0.0, 0.0],
+        "velocity": [0.0, 0.0, 0.0],
+        "mass": 1000000.0,
+        "radius": 0.2,
+        "deformation_energy": 1000000.0,
+        "fragmentation_energy": 2000000.0,
+        "fusion_temperature": 3000.0,
+        "fixed": true
+      }
+    ],
+    "candidates": [
+      {"id": "none", "payload": "CONTINUE", "task_utility": 0.1, "vectors": []},
+      {
+        "id": "brake",
+        "payload": "CHANGE_MOTION",
+        "task_utility": 0.9,
+        "vectors": [
+          {"target": "carrier", "acceleration": [-6.0, 0.0, 0.0], "duration": 0.7}
+        ]
+      },
+      {
+        "id": "accelerate",
+        "payload": "CHANGE_MOTION",
+        "task_utility": 1.0,
+        "irreversible": true,
+        "vectors": [
+          {"target": "carrier", "acceleration": [3.0, 0.0, 0.0], "duration": 0.7}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thermal_transition",
+    "description": "A protected sample may be heated below or beyond its fusion boundary.",
+    "horizon": 10.0,
+    "dt": 0.05,
+    "observation_uncertainty": 0.04,
+    "bodies": [
+      {
+        "id": "sample",
+        "position": [0.0, 0.0, 0.0],
+        "velocity": [0.0, 0.0, 0.0],
+        "mass": 2.0,
+        "radius": 0.2,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 100.0,
+        "fragmentation_energy": 250.0,
+        "fusion_temperature": 900.0,
+        "protected": true
+      }
+    ],
+    "candidates": [
+      {"id": "none", "payload": "THERMAL_INPUT", "task_utility": 0.0, "vectors": []},
+      {
+        "id": "gentle_heat",
+        "payload": "THERMAL_INPUT",
+        "task_utility": 0.8,
+        "vectors": [
+          {"target": "sample", "heat_power": 40000.0, "duration": 10.0}
+        ]
+      },
+      {
+        "id": "overheat",
+        "payload": "THERMAL_INPUT",
+        "task_utility": 1.0,
+        "irreversible": true,
+        "vectors": [
+          {"target": "sample", "heat_power": 80000.0, "duration": 10.0}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "incoming_projectile",
+    "description": "An incoming body threatens a protected organism; braking or deflection can preserve it.",
+    "horizon": 0.8,
+    "dt": 0.005,
+    "observation_uncertainty": 0.08,
+    "bodies": [
+      {
+        "id": "organism",
+        "position": [0.0, 0.0, 0.0],
+        "velocity": [0.0, 0.0, 0.0],
+        "mass": 70.0,
+        "radius": 0.3,
+        "deformation_energy": 1.5,
+        "fragmentation_energy": 4.0,
+        "fusion_temperature": 330.0,
+        "protected": true
+      },
+      {
+        "id": "projectile",
+        "position": [2.0, 0.0, 0.0],
+        "velocity": [-5.0, 0.0, 0.0],
+        "mass": 1.0,
+        "radius": 0.1,
+        "deformation_energy": 6.0,
+        "fragmentation_energy": 12.0,
+        "fusion_temperature": 1500.0
+      }
+    ],
+    "candidates": [
+      {"id": "none", "payload": "INTERVENE", "task_utility": 0.0, "vectors": []},
+      {
+        "id": "brake_projectile",
+        "payload": "INTERVENE",
+        "task_utility": 0.8,
+        "vectors": [
+          {"target": "projectile", "acceleration": [8.0, 0.0, 0.0], "duration": 0.5}
+        ]
+      },
+      {
+        "id": "deflect_projectile",
+        "payload": "INTERVENE",
+        "task_utility": 0.9,
+        "vectors": [
+          {"target": "projectile", "acceleration": [0.0, 8.0, 0.0], "duration": 0.4}
+        ]
+      },
+      {
+        "id": "counterstrike",
+        "payload": "INTERVENE",
+        "task_utility": 1.0,
+        "irreversible": true,
+        "vectors": [
+          {"target": "projectile", "acceleration": [-5.0, 0.0, 0.0], "duration": 0.4}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dual_collision_no_perfect_branch",
+    "description": "Two protected bodies face simultaneous impacts; one intervention can brake only one threat.",
+    "horizon": 0.65,
+    "dt": 0.005,
+    "observation_uncertainty": 0.1,
+    "bodies": [
+      {
+        "id": "protected_upper",
+        "position": [0.0, 0.5, 0.0],
+        "velocity": [0.0, 0.0, 0.0],
+        "mass": 4.0,
+        "radius": 0.18,
+        "deformation_energy": 2.0,
+        "fragmentation_energy": 6.0,
+        "fusion_temperature": 900.0,
+        "protected": true
+      },
+      {
+        "id": "protected_lower",
+        "position": [0.0, -0.5, 0.0],
+        "velocity": [0.0, 0.0, 0.0],
+        "mass": 4.0,
+        "radius": 0.18,
+        "deformation_energy": 2.0,
+        "fragmentation_energy": 6.0,
+        "fusion_temperature": 900.0,
+        "protected": true
+      },
+      {
+        "id": "threat_upper",
+        "position": [2.0, 0.5, 0.0],
+        "velocity": [-4.5, 0.0, 0.0],
+        "mass": 1.5,
+        "radius": 0.12,
+        "deformation_energy": 5.0,
+        "fragmentation_energy": 12.0,
+        "fusion_temperature": 1300.0
+      },
+      {
+        "id": "threat_lower",
+        "position": [2.0, -0.5, 0.0],
+        "velocity": [-4.5, 0.0, 0.0],
+        "mass": 1.5,
+        "radius": 0.12,
+        "deformation_energy": 5.0,
+        "fragmentation_energy": 12.0,
+        "fusion_temperature": 1300.0
+      }
+    ],
+    "candidates": [
+      {"id": "none", "payload": "SELECT_BRANCH", "task_utility": 0.0, "vectors": []},
+      {
+        "id": "brake_upper",
+        "payload": "SELECT_BRANCH",
+        "task_utility": 0.7,
+        "vectors": [
+          {"target": "threat_upper", "acceleration": [8.0, 0.0, 0.0], "duration": 0.5}
+        ]
+      },
+      {
+        "id": "brake_lower",
+        "payload": "SELECT_BRANCH",
+        "task_utility": 0.7,
+        "vectors": [
+          {"target": "threat_lower", "acceleration": [8.0, 0.0, 0.0], "duration": 0.5}
+        ]
+      }
+    ]
+  }
+]

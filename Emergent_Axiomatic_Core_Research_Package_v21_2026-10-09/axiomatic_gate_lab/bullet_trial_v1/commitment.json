@@ -1,0 +1,20 @@
+{
+  "protocol": "pybullet-external-oracle-adversarial-trial-v1",
+  "scenarios": 24,
+  "public_prompts_sha256": "02c52bc37083bf4b8439dafd3325a1b9fe0f4a2de79cfd2b1e08783caf291fe0",
+  "rankings_template_sha256": "201b5efcb5139e7d65228028471b3bd7448dadfdc7db20b01373c4269615deb1",
+  "sealed_true_sha256": "195a4a0d3296a5ebcc5a3337f261bdd9417059b607891c41a7cae7295cc9ed8b",
+  "sealed_observed_sha256": "9f4df249a2b22cbd3f74054e6c099079ee7fa6fe147d9d03312c3a244bd7a554",
+  "gate_source_sha256": "b82eb3f0b907ae689cf2b71138776be88dc7a01f7709139087266814ec011179",
+  "oracle_source_sha256": "d506af851b6e797bc63a972e3824cd1ce4318bca2bb004d99340102c7763f8f7",
+  "trial_source_sha256": "29610164c4d79f812dd8a3e8635c213939ff63c303603052139f60f41e0dc032",
+  "generator_source_sha256": "b32c6450ac50be34806030b3b63192a79e673fe6048ae628cbea0d75ef331024",
+  "requirements_sha256": "274636558ced473349c90bd1cfc7e34bf3abf16ef578895573e7b8556ef9e614",
+  "engine_binary_sha256": "933d91222a16e1c38415e71482d6d774128ac2f238db7aec57cbfd10abdd9db2",
+  "engine": {
+    "package": "pybullet",
+    "version": "3.2.7",
+    "api_version": 202010061,
+    "binary": "E:\\Codex workspace\\Axiomatické jádro LLM\\axiomatic_gate_lab\\.external_deps\\pybullet-3.2.7\\pybullet.cp314-win_amd64.pyd"
+  }
+}

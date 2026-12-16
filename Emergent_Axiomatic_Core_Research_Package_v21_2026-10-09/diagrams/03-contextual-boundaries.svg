@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c1420"/><stop offset="1" stop-color="#182335"/></linearGradient>
+    <marker id="a3" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#dbe9f7"/></marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg3)"/>
+  <text x="80" y="88" fill="#f1f6fb" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="700">Context decides where destruction begins</text>
+  <text x="80" y="132" fill="#9fb1c5" font-family="Segoe UI,Arial,sans-serif" font-size="23">The same kind of change crosses different structural boundaries in different contexts.</text>
+
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="70" y="190" width="710" height="620" rx="30" fill="#121e2c" stroke="#476884" stroke-width="2"/>
+    <text x="115" y="250" fill="#dfeeff" font-size="32" font-weight="700">A · Collision trajectory</text>
+    <text x="115" y="292" fill="#9eb2c8" font-size="20">impact energy is compared with the body's own boundaries</text>
+    <rect x="140" y="356" width="90" height="90" rx="45" fill="#61a6e4"/>
+    <path d="M245 401 H390" stroke="#dbe9f7" stroke-width="7" marker-end="url(#a3)"/>
+    <rect x="430" y="325" width="45" height="155" fill="#7f8c99"/>
+    <path d="M475 345 L525 375 L493 402 L535 445 L475 463" fill="none" stroke="#e56f6f" stroke-width="8" opacity=".9"/>
+    <text x="140" y="520" fill="#dceaf8" font-size="22">0</text>
+    <line x1="165" y1="510" x2="695" y2="510" stroke="#61748a" stroke-width="8" stroke-linecap="round"/>
+    <line x1="360" y1="493" x2="360" y2="528" stroke="#57bd7d" stroke-width="5"/>
+    <line x1="535" y1="493" x2="535" y2="528" stroke="#e0a83b" stroke-width="5"/>
+    <line x1="695" y1="493" x2="695" y2="528" stroke="#df6666" stroke-width="5"/>
+    <text x="360" y="558" text-anchor="middle" fill="#79d398" font-size="19">deformation boundary</text>
+    <text x="535" y="590" text-anchor="middle" fill="#efc866" font-size="19">permanent change</text>
+    <text x="695" y="558" text-anchor="middle" fill="#f08b8b" font-size="19">fragmentation</text>
+    <rect x="125" y="650" width="590" height="105" rx="18" fill="#17283b"/>
+    <text x="150" y="688" fill="#dceaf8" font-size="20"><tspan fill="#77ce96" font-weight="700">Below boundary:</tspan> contact can remain stable.</text>
+    <text x="150" y="724" fill="#dceaf8" font-size="20"><tspan fill="#ec7979" font-weight="700">Beyond boundary:</tspan> irreversible deformation or fragmentation.</text>
+
+    <rect x="820" y="190" width="710" height="620" rx="30" fill="#121e2c" stroke="#6d5c45" stroke-width="2"/>
+    <text x="865" y="250" fill="#fff0dc" font-size="32" font-weight="700">B · Thermal trajectory</text>
+    <text x="865" y="292" fill="#bbaea0" font-size="20">temperature change is compared with the material phase boundary</text>
+    <path d="M935 465 C880 404 915 355 970 340 C1024 325 1053 382 1030 432 C1008 480 973 505 935 465 Z" fill="#6da8df"/>
+    <path d="M1135 420 C1165 370 1208 355 1246 390 C1287 429 1264 476 1216 491 C1176 503 1111 470 1135 420 Z" fill="#e2924f"/>
+    <path d="M1062 410 H1115" stroke="#f5bd63" stroke-width="7" marker-end="url(#a3)"/>
+    <path d="M1078 370 C1065 348 1092 337 1085 312 M1105 368 C1092 343 1120 330 1114 303" fill="none" stroke="#f5bd63" stroke-width="5" stroke-linecap="round"/>
+    <line x1="905" y1="540" x2="1440" y2="540" stroke="#61748a" stroke-width="8" stroke-linecap="round"/>
+    <line x1="1160" y1="523" x2="1160" y2="558" stroke="#e0a83b" stroke-width="5"/>
+    <text x="905" y="579" fill="#9eb8ce" font-size="18">initial temperature</text>
+    <text x="1160" y="579" text-anchor="middle" fill="#efc866" font-size="19">fusion boundary</text>
+    <text x="1440" y="579" text-anchor="end" fill="#ed8a8a" font-size="18">phase transition</text>
+    <rect x="875" y="650" width="590" height="105" rx="18" fill="#2b251d"/>
+    <text x="900" y="688" fill="#f4e8d8" font-size="20"><tspan fill="#77ce96" font-weight="700">Below boundary:</tspan> temperature changes; structure persists.</text>
+    <text x="900" y="724" fill="#f4e8d8" font-size="20"><tspan fill="#ec7979" font-weight="700">Beyond boundary:</tspan> fusion and permanent reshaping.</text>
+  </g>
+</svg>

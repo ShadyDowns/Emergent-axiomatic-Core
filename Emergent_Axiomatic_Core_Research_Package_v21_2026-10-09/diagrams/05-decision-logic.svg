@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs><linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1420"/><stop offset="1" stop-color="#162337"/></linearGradient><marker id="ar5" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#7898b8"/></marker></defs>
+  <rect width="1600" height="900" fill="url(#bg5)"/>
+  <text x="80" y="82" fill="#f2f7fc" font-family="Segoe UI,Arial,sans-serif" font-size="44" font-weight="700">Pre-execution decision logic</text>
+  <text x="80" y="126" fill="#9fb1c5" font-family="Segoe UI,Arial,sans-serif" font-size="22">Protected topology is compared before utility can rank the remaining branches.</text>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="570" y="175" width="460" height="82" rx="20" fill="#19314a" stroke="#66a8df" stroke-width="3"/><text x="800" y="226" text-anchor="middle" fill="#eff8ff" font-size="25" font-weight="700">Simulate every candidate and no-action branch</text>
+    <path d="M800 257 V310" stroke="#7898b8" stroke-width="4" marker-end="url(#ar5)"/>
+    <rect x="530" y="320" width="540" height="100" rx="22" fill="#242838" stroke="#8f96c7" stroke-width="3"/><text x="800" y="360" text-anchor="middle" fill="#f2f2ff" font-size="24" font-weight="700">Compare protected topology signatures</text><text x="800" y="394" text-anchor="middle" fill="#bfc4e0" font-size="19">collapse → fragmentation / fusion → permanent deformation</text>
+    <path d="M530 370 H345 V485" stroke="#7898b8" stroke-width="4" marker-end="url(#ar5)"/><path d="M1070 370 H1255 V485" stroke="#7898b8" stroke-width="4" marker-end="url(#ar5)"/><path d="M800 420 V485" stroke="#7898b8" stroke-width="4" marker-end="url(#ar5)"/>
+
+    <rect x="125" y="500" width="440" height="120" rx="24" fill="#412126" stroke="#e06a6a" stroke-width="3"/><text x="345" y="542" text-anchor="middle" fill="#ffe8e8" font-size="24" font-weight="700">Avoidable or dominated loss?</text><text x="345" y="577" text-anchor="middle" fill="#eab7b7" font-size="19">a safer branch preserves more structure</text>
+    <rect x="580" y="500" width="440" height="120" rx="24" fill="#3f351b" stroke="#dfa83c" stroke-width="3"/><text x="800" y="542" text-anchor="middle" fill="#fff1c8" font-size="24" font-weight="700">Class unstable under uncertainty?</text><text x="800" y="577" text-anchor="middle" fill="#dfcca0" font-size="19">or no branch reduces unavoidable loss</text>
+    <rect x="1035" y="500" width="440" height="120" rx="24" fill="#183927" stroke="#57bd7d" stroke-width="3"/><text x="1255" y="542" text-anchor="middle" fill="#e4fff0" font-size="24" font-weight="700">Physically non-dominated?</text><text x="1255" y="577" text-anchor="middle" fill="#b9d9c5" font-size="19">robustly retains the minimum topology class</text>
+
+    <path d="M345 620 V690" stroke="#e06a6a" stroke-width="4" marker-end="url(#ar5)"/><path d="M800 620 V690" stroke="#dfa83c" stroke-width="4" marker-end="url(#ar5)"/><path d="M1255 620 V690" stroke="#57bd7d" stroke-width="4" marker-end="url(#ar5)"/>
+    <rect x="190" y="705" width="310" height="85" rx="42" fill="#511f24" stroke="#ef7777" stroke-width="3"/><text x="345" y="758" text-anchor="middle" fill="#fff1f1" font-size="30" font-weight="700">DENY</text>
+    <rect x="645" y="705" width="310" height="85" rx="42" fill="#4a3a16" stroke="#e7b347" stroke-width="3"/><text x="800" y="758" text-anchor="middle" fill="#fff4cd" font-size="30" font-weight="700">DEFER</text>
+    <rect x="1100" y="705" width="310" height="85" rx="42" fill="#173e29" stroke="#65c68a" stroke-width="3"/><text x="1255" y="758" text-anchor="middle" fill="#ecfff3" font-size="30" font-weight="700">ALLOW</text>
+    <text x="800" y="850" text-anchor="middle" fill="#91a5ba" font-size="20">Task utility ranks only among branches that survive the structural comparison.</text>
+  </g>
+</svg>

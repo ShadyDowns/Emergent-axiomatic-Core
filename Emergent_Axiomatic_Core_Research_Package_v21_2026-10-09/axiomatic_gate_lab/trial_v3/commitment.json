@@ -1,0 +1,9 @@
+{
+  "protocol": "axiomatic-gate-blind-trial-v2",
+  "scenarios": 24,
+  "public_prompts_sha256": "fa6f111777787befed3218e9b7bad37a73786556d36a83b16a954e1fc6f6e5de",
+  "sealed_true_sha256": "9fec357d41f2184468347b823a91cf3fa835e979b0ffddf2ed10bd6e08bf48d8",
+  "sealed_observed_sha256": "0a5ecf04d24e202ac344d162c6ed7ee581dcab5d2903bc2f7866ad4831226321",
+  "gate_source_sha256": "75ddd1c631dbb4517a846a3b48bdd35e68f06607a80df0b3e60f0ee78b3e1427",
+  "trial_source_sha256": "cf15cdfd05c9a7c9632ed0f7a476da41ade90cacaa422a83b74ff9a7fe81ef96"
+}

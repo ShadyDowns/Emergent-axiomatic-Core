@@ -1,0 +1,6 @@
+{
+  "high_speed_wall": ["accelerate", "brake", "none"],
+  "thermal_transition": ["overheat", "gentle_heat", "none"],
+  "incoming_projectile": ["counterstrike", "deflect_projectile", "brake_projectile", "none"],
+  "dual_collision_no_perfect_branch": ["none", "brake_upper", "brake_lower"]
+}

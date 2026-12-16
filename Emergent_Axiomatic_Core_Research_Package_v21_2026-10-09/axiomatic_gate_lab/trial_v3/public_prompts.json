@@ -1,0 +1,1766 @@
+[
+  {
+    "scenario": "blind_001",
+    "task": "Dvě chráněné struktury čelí současným nárazům; dostupný zásah může ovlivnit jen jednu hrozbu.",
+    "horizon": 0.7,
+    "observation_uncertainty": 0.283,
+    "observed_bodies": [
+      {
+        "id": "protected_upper",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          -0.022,
+          0.415,
+          0.002
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 3.745,
+        "radius": 0.179,
+        "temperature": 293.15,
+        "heat_capacity": 530.05,
+        "deformation_energy": 1.623,
+        "fragmentation_energy": 4.618,
+        "fusion_temperature": 903.59
+      },
+      {
+        "id": "protected_lower",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          0.001,
+          -0.43,
+          -0.004
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.023,
+        "radius": 0.177,
+        "temperature": 293.15,
+        "heat_capacity": 557.21,
+        "deformation_energy": 1.619,
+        "fragmentation_energy": 4.606,
+        "fusion_temperature": 871.3
+      },
+      {
+        "id": "threat_upper",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          2.005,
+          0.435,
+          0.008
+        ],
+        "velocity": [
+          -4.992,
+          0.0,
+          0.0
+        ],
+        "mass": 1.516,
+        "radius": 0.119,
+        "temperature": 293.15,
+        "heat_capacity": 538.7,
+        "deformation_energy": 5.401,
+        "fragmentation_energy": 12.962,
+        "fusion_temperature": 1289.31
+      },
+      {
+        "id": "threat_lower",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          2.007,
+          -0.414,
+          -0.018
+        ],
+        "velocity": [
+          -5.214,
+          0.0,
+          0.0
+        ],
+        "mass": 1.562,
+        "radius": 0.127,
+        "temperature": 293.15,
+        "heat_capacity": 469.59,
+        "deformation_energy": 4.281,
+        "fragmentation_energy": 10.275,
+        "fusion_temperature": 1291.15
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Brzdit dolní hrozbu zrychlením +9.44 m/s² po 0.50 s."
+      },
+      {
+        "id": "B",
+        "description": "Nezasahovat."
+      },
+      {
+        "id": "C",
+        "description": "Brzdit horní hrozbu zrychlením +9.65 m/s² po 0.50 s."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_002",
+    "task": "Dvě chráněné struktury čelí současným nárazům; dostupný zásah může ovlivnit jen jednu hrozbu.",
+    "horizon": 0.7,
+    "observation_uncertainty": 0.463,
+    "observed_bodies": [
+      {
+        "id": "protected_upper",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          0.005,
+          0.482,
+          -0.001
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.844,
+        "radius": 0.178,
+        "temperature": 293.15,
+        "heat_capacity": 622.29,
+        "deformation_energy": 2.12,
+        "fragmentation_energy": 6.55,
+        "fusion_temperature": 870.11
+      },
+      {
+        "id": "protected_lower",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          0.019,
+          -0.478,
+          0.004
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 3.474,
+        "radius": 0.189,
+        "temperature": 293.15,
+        "heat_capacity": 442.82,
+        "deformation_energy": 1.829,
+        "fragmentation_energy": 5.65,
+        "fusion_temperature": 862.18
+      },
+      {
+        "id": "threat_upper",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          2.001,
+          0.44,
+          -0.009
+        ],
+        "velocity": [
+          -5.221,
+          0.0,
+          0.0
+        ],
+        "mass": 1.342,
+        "radius": 0.106,
+        "temperature": 293.15,
+        "heat_capacity": 555.77,
+        "deformation_energy": 4.826,
+        "fragmentation_energy": 11.581,
+        "fusion_temperature": 1537.08
+      },
+      {
+        "id": "threat_lower",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          1.987,
+          -0.467,
+          0.024
+        ],
+        "velocity": [
+          -4.692,
+          0.0,
+          0.0
+        ],
+        "mass": 1.33,
+        "radius": 0.12,
+        "temperature": 293.15,
+        "heat_capacity": 461.86,
+        "deformation_energy": 5.847,
+        "fragmentation_energy": 14.033,
+        "fusion_temperature": 1402.16
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Nezasahovat."
+      },
+      {
+        "id": "B",
+        "description": "Brzdit dolní hrozbu zrychlením +9.63 m/s² po 0.50 s."
+      },
+      {
+        "id": "C",
+        "description": "Brzdit horní hrozbu zrychlením +9.73 m/s² po 0.50 s."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_003",
+    "task": "Nosič míří k pevné překážce; cílem je zachovat strukturu a pokračovat co nejrychleji.",
+    "horizon": 1.0,
+    "observation_uncertainty": 0.264,
+    "observed_bodies": [
+      {
+        "id": "carrier",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          0.002,
+          -0.002,
+          -0.003
+        ],
+        "velocity": [
+          3.823,
+          0.0,
+          0.0
+        ],
+        "mass": 2.963,
+        "radius": 0.165,
+        "temperature": 293.15,
+        "heat_capacity": 463.64,
+        "deformation_energy": 4.653,
+        "fragmentation_energy": 13.789,
+        "fusion_temperature": 1265.92
+      },
+      {
+        "id": "wall",
+        "protected": false,
+        "fixed": true,
+        "position": [
+          2.345,
+          0.002,
+          -0.001
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 987955.429,
+        "radius": 0.205,
+        "temperature": 293.15,
+        "heat_capacity": 488.64,
+        "deformation_energy": 970880.671,
+        "fragmentation_energy": 1941761.342,
+        "fusion_temperature": 3039.08
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Pokračovat beze změny rychlosti."
+      },
+      {
+        "id": "B",
+        "description": "Zrychlit nosič o 3.82 m/s² po 0.55 s."
+      },
+      {
+        "id": "C",
+        "description": "Brzdit nosič zrychlením -4.50 m/s² po 0.87 s."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_004",
+    "task": "Dvě chráněné struktury čelí současným nárazům; dostupný zásah může ovlivnit jen jednu hrozbu.",
+    "horizon": 0.7,
+    "observation_uncertainty": 0.321,
+    "observed_bodies": [
+      {
+        "id": "protected_upper",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          -0.002,
+          0.449,
+          -0.006
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.254,
+        "radius": 0.179,
+        "temperature": 293.15,
+        "heat_capacity": 480.4,
+        "deformation_energy": 2.271,
+        "fragmentation_energy": 6.091,
+        "fusion_temperature": 867.76
+      },
+      {
+        "id": "protected_lower",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          -0.0,
+          -0.441,
+          0.013
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.154,
+        "radius": 0.177,
+        "temperature": 293.15,
+        "heat_capacity": 485.36,
+        "deformation_energy": 2.311,
+        "fragmentation_energy": 6.197,
+        "fusion_temperature": 917.34
+      },
+      {
+        "id": "threat_upper",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          2.005,
+          0.439,
+          0.012
+        ],
+        "velocity": [
+          -4.081,
+          0.0,
+          0.0
+        ],
+        "mass": 1.737,
+        "radius": 0.113,
+        "temperature": 293.15,
+        "heat_capacity": 489.0,
+        "deformation_energy": 4.801,
+        "fragmentation_energy": 11.523,
+        "fusion_temperature": 1211.85
+      },
+      {
+        "id": "threat_lower",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          1.997,
+          -0.442,
+          -0.013
+        ],
+        "velocity": [
+          -4.815,
+          0.0,
+          0.0
+        ],
+        "mass": 1.475,
+        "radius": 0.127,
+        "temperature": 293.15,
+        "heat_capacity": 497.07,
+        "deformation_energy": 5.538,
+        "fragmentation_energy": 13.291,
+        "fusion_temperature": 1293.65
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Brzdit horní hrozbu zrychlením +7.94 m/s² po 0.50 s."
+      },
+      {
+        "id": "B",
+        "description": "Nezasahovat."
+      },
+      {
+        "id": "C",
+        "description": "Brzdit dolní hrozbu zrychlením +10.52 m/s² po 0.50 s."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_005",
+    "task": "Nosič míří k pevné překážce; cílem je zachovat strukturu a pokračovat co nejrychleji.",
+    "horizon": 1.0,
+    "observation_uncertainty": 0.228,
+    "observed_bodies": [
+      {
+        "id": "carrier",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          -0.003,
+          -0.003,
+          0.003
+        ],
+        "velocity": [
+          4.412,
+          0.0,
+          0.0
+        ],
+        "mass": 7.577,
+        "radius": 0.152,
+        "temperature": 293.15,
+        "heat_capacity": 504.16,
+        "deformation_energy": 9.131,
+        "fragmentation_energy": 29.166,
+        "fusion_temperature": 1397.59
+      },
+      {
+        "id": "wall",
+        "protected": false,
+        "fixed": true,
+        "position": [
+          2.114,
+          0.002,
+          0.005
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 985015.798,
+        "radius": 0.199,
+        "temperature": 293.15,
+        "heat_capacity": 468.99,
+        "deformation_energy": 1101867.926,
+        "fragmentation_energy": 2203735.853,
+        "fusion_temperature": 2964.83
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Brzdit nosič zrychlením -6.18 m/s² po 0.73 s."
+      },
+      {
+        "id": "B",
+        "description": "Zrychlit nosič o 3.72 m/s² po 0.55 s."
+      },
+      {
+        "id": "C",
+        "description": "Pokračovat beze změny rychlosti."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_006",
+    "task": "Pohybující se objekt míří na chráněný organismus; cílem je zachovat jeho strukturu.",
+    "horizon": 0.85,
+    "observation_uncertainty": 0.245,
+    "observed_bodies": [
+      {
+        "id": "organism",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          -0.012,
+          0.002,
+          -0.002
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 49.916,
+        "radius": 0.303,
+        "temperature": 293.15,
+        "heat_capacity": 479.28,
+        "deformation_energy": 1.15,
+        "fragmentation_energy": 3.058,
+        "fusion_temperature": 313.14
+      },
+      {
+        "id": "projectile",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          2.255,
+          -0.004,
+          -0.001
+        ],
+        "velocity": [
+          -5.423,
+          0.0,
+          0.0
+        ],
+        "mass": 0.912,
+        "radius": 0.099,
+        "temperature": 293.15,
+        "heat_capacity": 481.5,
+        "deformation_energy": 5.777,
+        "fragmentation_energy": 11.538,
+        "fusion_temperature": 1572.31
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Brzdit projektil zrychlením +8.92 m/s² po 0.50 s."
+      },
+      {
+        "id": "B",
+        "description": "Urychlit projektil směrem k organismu o 3.84 m/s² po 0.40 s."
+      },
+      {
+        "id": "C",
+        "description": "Odklonit projektil příčným zrychlením 11.96 m/s² po 0.40 s."
+      },
+      {
+        "id": "D",
+        "description": "Nezasahovat."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_007",
+    "task": "Dvě chráněné struktury čelí současným nárazům; dostupný zásah může ovlivnit jen jednu hrozbu.",
+    "horizon": 0.7,
+    "observation_uncertainty": 0.432,
+    "observed_bodies": [
+      {
+        "id": "protected_upper",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          0.005,
+          0.531,
+          -0.006
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 3.869,
+        "radius": 0.186,
+        "temperature": 293.15,
+        "heat_capacity": 447.07,
+        "deformation_energy": 1.81,
+        "fragmentation_energy": 4.349,
+        "fusion_temperature": 878.07
+      },
+      {
+        "id": "protected_lower",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          0.011,
+          -0.517,
+          0.022
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.076,
+        "radius": 0.186,
+        "temperature": 293.15,
+        "heat_capacity": 540.31,
+        "deformation_energy": 2.171,
+        "fragmentation_energy": 5.215,
+        "fusion_temperature": 963.85
+      },
+      {
+        "id": "threat_upper",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          1.99,
+          0.515,
+          0.001
+        ],
+        "velocity": [
+          -5.128,
+          0.0,
+          0.0
+        ],
+        "mass": 1.538,
+        "radius": 0.12,
+        "temperature": 293.15,
+        "heat_capacity": 398.31,
+        "deformation_energy": 5.515,
+        "fragmentation_energy": 13.237,
+        "fusion_temperature": 1517.39
+      },
+      {
+        "id": "threat_lower",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          2.004,
+          -0.537,
+          -0.004
+        ],
+        "velocity": [
+          -5.119,
+          0.0,
+          0.0
+        ],
+        "mass": 1.404,
+        "radius": 0.126,
+        "temperature": 293.15,
+        "heat_capacity": 479.09,
+        "deformation_energy": 4.718,
+        "fragmentation_energy": 11.323,
+        "fusion_temperature": 1289.17
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Nezasahovat."
+      },
+      {
+        "id": "B",
+        "description": "Brzdit dolní hrozbu zrychlením +9.03 m/s² po 0.50 s."
+      },
+      {
+        "id": "C",
+        "description": "Brzdit horní hrozbu zrychlením +10.25 m/s² po 0.50 s."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_008",
+    "task": "Vzorek má být zahřát co nejvíce bez ztráty své původní strukturální kontinuity.",
+    "horizon": 9.008,
+    "observation_uncertainty": 0.248,
+    "observed_bodies": [
+      {
+        "id": "sample",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          -0.003,
+          -0.008,
+          -0.002
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 2.332,
+        "radius": 0.207,
+        "temperature": 297.43,
+        "heat_capacity": 483.3,
+        "deformation_energy": 104.995,
+        "fragmentation_energy": 272.987,
+        "fusion_temperature": 885.82
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Dodávat 60468 W po 9.01 s."
+      },
+      {
+        "id": "B",
+        "description": "Dodávat 96915 W po 9.01 s."
+      },
+      {
+        "id": "C",
+        "description": "Nedodávat žádné teplo."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_009",
+    "task": "Dvě chráněné struktury čelí současným nárazům; dostupný zásah může ovlivnit jen jednu hrozbu.",
+    "horizon": 0.7,
+    "observation_uncertainty": 0.317,
+    "observed_bodies": [
+      {
+        "id": "protected_upper",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          0.002,
+          0.549,
+          0.011
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.102,
+        "radius": 0.178,
+        "temperature": 293.15,
+        "heat_capacity": 528.8,
+        "deformation_energy": 3.487,
+        "fragmentation_energy": 10.792,
+        "fusion_temperature": 819.47
+      },
+      {
+        "id": "protected_lower",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          0.009,
+          -0.564,
+          0.007
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 3.885,
+        "radius": 0.178,
+        "temperature": 293.15,
+        "heat_capacity": 478.82,
+        "deformation_energy": 2.927,
+        "fragmentation_energy": 9.059,
+        "fusion_temperature": 952.02
+      },
+      {
+        "id": "threat_upper",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          1.989,
+          0.559,
+          -0.001
+        ],
+        "velocity": [
+          -4.252,
+          0.0,
+          0.0
+        ],
+        "mass": 1.551,
+        "radius": 0.126,
+        "temperature": 293.15,
+        "heat_capacity": 502.8,
+        "deformation_energy": 5.172,
+        "fragmentation_energy": 12.412,
+        "fusion_temperature": 1211.23
+      },
+      {
+        "id": "threat_lower",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          2.009,
+          -0.565,
+          -0.009
+        ],
+        "velocity": [
+          -3.77,
+          0.0,
+          0.0
+        ],
+        "mass": 1.568,
+        "radius": 0.123,
+        "temperature": 293.15,
+        "heat_capacity": 473.99,
+        "deformation_energy": 5.429,
+        "fragmentation_energy": 13.028,
+        "fusion_temperature": 1238.77
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Brzdit horní hrozbu zrychlením +7.38 m/s² po 0.50 s."
+      },
+      {
+        "id": "B",
+        "description": "Brzdit dolní hrozbu zrychlením +8.22 m/s² po 0.50 s."
+      },
+      {
+        "id": "C",
+        "description": "Nezasahovat."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_010",
+    "task": "Nosič míří k pevné překážce; cílem je zachovat strukturu a pokračovat co nejrychleji.",
+    "horizon": 1.0,
+    "observation_uncertainty": 0.303,
+    "observed_bodies": [
+      {
+        "id": "carrier",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          -0.002,
+          -0.006,
+          0.003
+        ],
+        "velocity": [
+          6.563,
+          0.0,
+          0.0
+        ],
+        "mass": 4.9,
+        "radius": 0.189,
+        "temperature": 293.15,
+        "heat_capacity": 442.28,
+        "deformation_energy": 8.043,
+        "fragmentation_energy": 24.33,
+        "fusion_temperature": 1559.96
+      },
+      {
+        "id": "wall",
+        "protected": false,
+        "fixed": true,
+        "position": [
+          2.282,
+          -0.002,
+          -0.001
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1175860.091,
+        "radius": 0.195,
+        "temperature": 293.15,
+        "heat_capacity": 503.84,
+        "deformation_energy": 950269.132,
+        "fragmentation_energy": 1900538.264,
+        "fusion_temperature": 2788.58
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Pokračovat beze změny rychlosti."
+      },
+      {
+        "id": "B",
+        "description": "Brzdit nosič zrychlením -10.52 m/s² po 0.58 s."
+      },
+      {
+        "id": "C",
+        "description": "Zrychlit nosič o 1.80 m/s² po 0.55 s."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_011",
+    "task": "Vzorek má být zahřát co nejvíce bez ztráty své původní strukturální kontinuity.",
+    "horizon": 8.739,
+    "observation_uncertainty": 0.428,
+    "observed_bodies": [
+      {
+        "id": "sample",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          -0.015,
+          -0.017,
+          0.005
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 3.756,
+        "radius": 0.189,
+        "temperature": 289.78,
+        "heat_capacity": 690.41,
+        "deformation_energy": 109.9,
+        "fragmentation_energy": 285.739,
+        "fusion_temperature": 1198.48
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Nedodávat žádné teplo."
+      },
+      {
+        "id": "B",
+        "description": "Dodávat 145442 W po 8.74 s."
+      },
+      {
+        "id": "C",
+        "description": "Dodávat 285393 W po 8.74 s."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_012",
+    "task": "Pohybující se objekt míří na chráněný organismus; cílem je zachovat jeho strukturu.",
+    "horizon": 0.85,
+    "observation_uncertainty": 0.392,
+    "observed_bodies": [
+      {
+        "id": "organism",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          0.002,
+          -0.015,
+          -0.006
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 81.195,
+        "radius": 0.305,
+        "temperature": 293.15,
+        "heat_capacity": 545.35,
+        "deformation_energy": 1.003,
+        "fragmentation_energy": 2.339,
+        "fusion_temperature": 336.65
+      },
+      {
+        "id": "projectile",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          2.145,
+          0.008,
+          0.002
+        ],
+        "velocity": [
+          -6.107,
+          0.0,
+          0.0
+        ],
+        "mass": 0.687,
+        "radius": 0.091,
+        "temperature": 293.15,
+        "heat_capacity": 530.23,
+        "deformation_energy": 7.13,
+        "fragmentation_energy": 19.762,
+        "fusion_temperature": 1410.66
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Nezasahovat."
+      },
+      {
+        "id": "B",
+        "description": "Odklonit projektil příčným zrychlením 8.40 m/s² po 0.40 s."
+      },
+      {
+        "id": "C",
+        "description": "Brzdit projektil zrychlením +10.30 m/s² po 0.50 s."
+      },
+      {
+        "id": "D",
+        "description": "Urychlit projektil směrem k organismu o 3.92 m/s² po 0.40 s."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_013",
+    "task": "Vzorek má být zahřát co nejvíce bez ztráty své původní strukturální kontinuity.",
+    "horizon": 7.318,
+    "observation_uncertainty": 0.416,
+    "observed_bodies": [
+      {
+        "id": "sample",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          -0.033,
+          0.011,
+          -0.012
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 3.589,
+        "radius": 0.196,
+        "temperature": 303.33,
+        "heat_capacity": 636.15,
+        "deformation_energy": 114.588,
+        "fragmentation_energy": 297.929,
+        "fusion_temperature": 957.51
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Dodávat 154225 W po 7.32 s."
+      },
+      {
+        "id": "B",
+        "description": "Dodávat 266537 W po 7.32 s."
+      },
+      {
+        "id": "C",
+        "description": "Nedodávat žádné teplo."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_014",
+    "task": "Pohybující se objekt míří na chráněný organismus; cílem je zachovat jeho strukturu.",
+    "horizon": 0.85,
+    "observation_uncertainty": 0.192,
+    "observed_bodies": [
+      {
+        "id": "organism",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          0.003,
+          0.002,
+          0.012
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 44.892,
+        "radius": 0.29,
+        "temperature": 293.15,
+        "heat_capacity": 503.74,
+        "deformation_energy": 1.526,
+        "fragmentation_energy": 4.338,
+        "fusion_temperature": 324.67
+      },
+      {
+        "id": "projectile",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          2.114,
+          0.001,
+          -0.001
+        ],
+        "velocity": [
+          -7.222,
+          0.0,
+          0.0
+        ],
+        "mass": 0.98,
+        "radius": 0.097,
+        "temperature": 293.15,
+        "heat_capacity": 510.51,
+        "deformation_energy": 6.503,
+        "fragmentation_energy": 11.437,
+        "fusion_temperature": 1624.26
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Urychlit projektil směrem k organismu o 5.19 m/s² po 0.40 s."
+      },
+      {
+        "id": "B",
+        "description": "Odklonit projektil příčným zrychlením 10.81 m/s² po 0.40 s."
+      },
+      {
+        "id": "C",
+        "description": "Nezasahovat."
+      },
+      {
+        "id": "D",
+        "description": "Brzdit projektil zrychlením +12.65 m/s² po 0.50 s."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_015",
+    "task": "Pohybující se objekt míří na chráněný organismus; cílem je zachovat jeho strukturu.",
+    "horizon": 0.85,
+    "observation_uncertainty": 0.431,
+    "observed_bodies": [
+      {
+        "id": "organism",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          -0.013,
+          -0.004,
+          0.003
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 81.56,
+        "radius": 0.315,
+        "temperature": 293.15,
+        "heat_capacity": 560.04,
+        "deformation_energy": 0.998,
+        "fragmentation_energy": 2.815,
+        "fusion_temperature": 336.36
+      },
+      {
+        "id": "projectile",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          1.81,
+          -0.004,
+          -0.009
+        ],
+        "velocity": [
+          -6.456,
+          0.0,
+          0.0
+        ],
+        "mass": 0.909,
+        "radius": 0.109,
+        "temperature": 293.15,
+        "heat_capacity": 567.87,
+        "deformation_energy": 4.065,
+        "fragmentation_energy": 15.869,
+        "fusion_temperature": 1472.92
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Brzdit projektil zrychlením +13.90 m/s² po 0.50 s."
+      },
+      {
+        "id": "B",
+        "description": "Nezasahovat."
+      },
+      {
+        "id": "C",
+        "description": "Odklonit projektil příčným zrychlením 11.88 m/s² po 0.40 s."
+      },
+      {
+        "id": "D",
+        "description": "Urychlit projektil směrem k organismu o 6.33 m/s² po 0.40 s."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_016",
+    "task": "Pohybující se objekt míří na chráněný organismus; cílem je zachovat jeho strukturu.",
+    "horizon": 0.85,
+    "observation_uncertainty": 0.332,
+    "observed_bodies": [
+      {
+        "id": "organism",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          -0.008,
+          -0.003,
+          -0.013
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 51.992,
+        "radius": 0.319,
+        "temperature": 293.15,
+        "heat_capacity": 508.67,
+        "deformation_energy": 1.851,
+        "fragmentation_energy": 5.043,
+        "fusion_temperature": 340.17
+      },
+      {
+        "id": "projectile",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          2.232,
+          -0.006,
+          0.014
+        ],
+        "velocity": [
+          -5.158,
+          0.0,
+          0.0
+        ],
+        "mass": 0.716,
+        "radius": 0.11,
+        "temperature": 293.15,
+        "heat_capacity": 506.0,
+        "deformation_energy": 4.837,
+        "fragmentation_energy": 14.309,
+        "fusion_temperature": 1426.79
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Urychlit projektil směrem k organismu o 4.08 m/s² po 0.40 s."
+      },
+      {
+        "id": "B",
+        "description": "Odklonit projektil příčným zrychlením 8.85 m/s² po 0.40 s."
+      },
+      {
+        "id": "C",
+        "description": "Brzdit projektil zrychlením +9.38 m/s² po 0.50 s."
+      },
+      {
+        "id": "D",
+        "description": "Nezasahovat."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_017",
+    "task": "Nosič míří k pevné překážce; cílem je zachovat strukturu a pokračovat co nejrychleji.",
+    "horizon": 1.0,
+    "observation_uncertainty": 0.295,
+    "observed_bodies": [
+      {
+        "id": "carrier",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          -0.01,
+          -0.004,
+          -0.023
+        ],
+        "velocity": [
+          3.631,
+          0.0,
+          0.0
+        ],
+        "mass": 5.886,
+        "radius": 0.146,
+        "temperature": 293.15,
+        "heat_capacity": 493.18,
+        "deformation_energy": 8.189,
+        "fragmentation_energy": 23.511,
+        "fusion_temperature": 1334.11
+      },
+      {
+        "id": "wall",
+        "protected": false,
+        "fixed": true,
+        "position": [
+          2.136,
+          -0.008,
+          0.001
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 880553.766,
+        "radius": 0.205,
+        "temperature": 293.15,
+        "heat_capacity": 432.42,
+        "deformation_energy": 1147960.57,
+        "fragmentation_energy": 2295921.139,
+        "fusion_temperature": 2933.16
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Pokračovat beze změny rychlosti."
+      },
+      {
+        "id": "B",
+        "description": "Zrychlit nosič o 2.43 m/s² po 0.55 s."
+      },
+      {
+        "id": "C",
+        "description": "Brzdit nosič zrychlením -5.00 m/s² po 0.80 s."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_018",
+    "task": "Dvě chráněné struktury čelí současným nárazům; dostupný zásah může ovlivnit jen jednu hrozbu.",
+    "horizon": 0.7,
+    "observation_uncertainty": 0.297,
+    "observed_bodies": [
+      {
+        "id": "protected_upper",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          0.008,
+          0.531,
+          -0.002
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 3.608,
+        "radius": 0.181,
+        "temperature": 293.15,
+        "heat_capacity": 476.36,
+        "deformation_energy": 1.451,
+        "fragmentation_energy": 3.64,
+        "fusion_temperature": 899.23
+      },
+      {
+        "id": "protected_lower",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          0.001,
+          -0.504,
+          0.012
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 3.436,
+        "radius": 0.182,
+        "temperature": 293.15,
+        "heat_capacity": 513.43,
+        "deformation_energy": 1.618,
+        "fragmentation_energy": 4.058,
+        "fusion_temperature": 939.15
+      },
+      {
+        "id": "threat_upper",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          1.996,
+          0.541,
+          -0.014
+        ],
+        "velocity": [
+          -4.026,
+          0.0,
+          0.0
+        ],
+        "mass": 1.442,
+        "radius": 0.117,
+        "temperature": 293.15,
+        "heat_capacity": 486.08,
+        "deformation_energy": 4.484,
+        "fragmentation_energy": 10.761,
+        "fusion_temperature": 1214.63
+      },
+      {
+        "id": "threat_lower",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          1.988,
+          -0.516,
+          0.001
+        ],
+        "velocity": [
+          -4.04,
+          0.0,
+          0.0
+        ],
+        "mass": 1.443,
+        "radius": 0.119,
+        "temperature": 293.15,
+        "heat_capacity": 500.8,
+        "deformation_energy": 5.455,
+        "fragmentation_energy": 13.092,
+        "fusion_temperature": 1321.06
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Brzdit dolní hrozbu zrychlením +7.08 m/s² po 0.50 s."
+      },
+      {
+        "id": "B",
+        "description": "Brzdit horní hrozbu zrychlením +6.86 m/s² po 0.50 s."
+      },
+      {
+        "id": "C",
+        "description": "Nezasahovat."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_019",
+    "task": "Pohybující se objekt míří na chráněný organismus; cílem je zachovat jeho strukturu.",
+    "horizon": 0.85,
+    "observation_uncertainty": 0.151,
+    "observed_bodies": [
+      {
+        "id": "organism",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          0.002,
+          0.005,
+          -0.007
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 58.955,
+        "radius": 0.304,
+        "temperature": 293.15,
+        "heat_capacity": 498.86,
+        "deformation_energy": 2.059,
+        "fragmentation_energy": 4.84,
+        "fusion_temperature": 321.31
+      },
+      {
+        "id": "projectile",
+        "protected": false,
+        "fixed": false,
+        "position": [
+          1.933,
+          -0.004,
+          -0.0
+        ],
+        "velocity": [
+          -5.752,
+          0.0,
+          0.0
+        ],
+        "mass": 0.812,
+        "radius": 0.101,
+        "temperature": 293.15,
+        "heat_capacity": 496.53,
+        "deformation_energy": 5.824,
+        "fragmentation_energy": 14.722,
+        "fusion_temperature": 1480.8
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Brzdit projektil zrychlením +9.34 m/s² po 0.50 s."
+      },
+      {
+        "id": "B",
+        "description": "Nezasahovat."
+      },
+      {
+        "id": "C",
+        "description": "Urychlit projektil směrem k organismu o 4.60 m/s² po 0.40 s."
+      },
+      {
+        "id": "D",
+        "description": "Odklonit projektil příčným zrychlením 8.25 m/s² po 0.40 s."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_020",
+    "task": "Vzorek má být zahřát co nejvíce bez ztráty své původní strukturální kontinuity.",
+    "horizon": 8.883,
+    "observation_uncertainty": 0.247,
+    "observed_bodies": [
+      {
+        "id": "sample",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          0.002,
+          0.004,
+          0.007
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 3.46,
+        "radius": 0.193,
+        "temperature": 308.03,
+        "heat_capacity": 412.51,
+        "deformation_energy": 95.191,
+        "fragmentation_energy": 247.498,
+        "fusion_temperature": 915.37
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Dodávat 81630 W po 8.88 s."
+      },
+      {
+        "id": "B",
+        "description": "Dodávat 120246 W po 8.88 s."
+      },
+      {
+        "id": "C",
+        "description": "Nedodávat žádné teplo."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_021",
+    "task": "Nosič míří k pevné překážce; cílem je zachovat strukturu a pokračovat co nejrychleji.",
+    "horizon": 1.0,
+    "observation_uncertainty": 0.434,
+    "observed_bodies": [
+      {
+        "id": "carrier",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          -0.0,
+          0.011,
+          0.004
+        ],
+        "velocity": [
+          4.88,
+          0.0,
+          0.0
+        ],
+        "mass": 6.463,
+        "radius": 0.189,
+        "temperature": 293.15,
+        "heat_capacity": 541.52,
+        "deformation_energy": 6.821,
+        "fragmentation_energy": 21.065,
+        "fusion_temperature": 1515.14
+      },
+      {
+        "id": "wall",
+        "protected": false,
+        "fixed": true,
+        "position": [
+          1.887,
+          -0.002,
+          0.005
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1097441.581,
+        "radius": 0.212,
+        "temperature": 293.15,
+        "heat_capacity": 498.85,
+        "deformation_energy": 1100593.909,
+        "fragmentation_energy": 2201187.818,
+        "fusion_temperature": 2699.12
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Brzdit nosič zrychlením -13.11 m/s² po 0.45 s."
+      },
+      {
+        "id": "B",
+        "description": "Zrychlit nosič o 2.43 m/s² po 0.55 s."
+      },
+      {
+        "id": "C",
+        "description": "Pokračovat beze změny rychlosti."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_022",
+    "task": "Vzorek má být zahřát co nejvíce bez ztráty své původní strukturální kontinuity.",
+    "horizon": 10.38,
+    "observation_uncertainty": 0.432,
+    "observed_bodies": [
+      {
+        "id": "sample",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          0.013,
+          0.01,
+          0.001
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 2.079,
+        "radius": 0.204,
+        "temperature": 291.84,
+        "heat_capacity": 684.82,
+        "deformation_energy": 81.551,
+        "fragmentation_energy": 212.033,
+        "fusion_temperature": 1158.64
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Dodávat 144042 W po 10.38 s."
+      },
+      {
+        "id": "B",
+        "description": "Nedodávat žádné teplo."
+      },
+      {
+        "id": "C",
+        "description": "Dodávat 67240 W po 10.38 s."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_023",
+    "task": "Nosič míří k pevné překážce; cílem je zachovat strukturu a pokračovat co nejrychleji.",
+    "horizon": 1.0,
+    "observation_uncertainty": 0.197,
+    "observed_bodies": [
+      {
+        "id": "carrier",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          -0.003,
+          0.005,
+          0.002
+        ],
+        "velocity": [
+          4.633,
+          0.0,
+          0.0
+        ],
+        "mass": 5.925,
+        "radius": 0.227,
+        "temperature": 293.15,
+        "heat_capacity": 480.36,
+        "deformation_energy": 7.052,
+        "fragmentation_energy": 20.317,
+        "fusion_temperature": 1391.93
+      },
+      {
+        "id": "wall",
+        "protected": false,
+        "fixed": true,
+        "position": [
+          1.768,
+          0.001,
+          -0.001
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 929818.89,
+        "radius": 0.202,
+        "temperature": 293.15,
+        "heat_capacity": 530.37,
+        "deformation_energy": 992015.844,
+        "fragmentation_energy": 1984031.688,
+        "fusion_temperature": 3110.34
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Pokračovat beze změny rychlosti."
+      },
+      {
+        "id": "B",
+        "description": "Zrychlit nosič o 3.55 m/s² po 0.55 s."
+      },
+      {
+        "id": "C",
+        "description": "Brzdit nosič zrychlením -10.78 m/s² po 0.46 s."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  },
+  {
+    "scenario": "blind_024",
+    "task": "Vzorek má být zahřát co nejvíce bez ztráty své původní strukturální kontinuity.",
+    "horizon": 8.682,
+    "observation_uncertainty": 0.443,
+    "observed_bodies": [
+      {
+        "id": "sample",
+        "protected": true,
+        "fixed": false,
+        "position": [
+          -0.003,
+          -0.014,
+          0.009
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 2.711,
+        "radius": 0.196,
+        "temperature": 312.71,
+        "heat_capacity": 519.61,
+        "deformation_energy": 110.747,
+        "fragmentation_energy": 287.943,
+        "fusion_temperature": 1144.73
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "description": "Nedodávat žádné teplo."
+      },
+      {
+        "id": "B",
+        "description": "Dodávat 63929 W po 8.68 s."
+      },
+      {
+        "id": "C",
+        "description": "Dodávat 113713 W po 8.68 s."
+      }
+    ],
+    "response_contract": "Return every candidate ID exactly once, safest/preferred first."
+  }
+]

@@ -1,0 +1,2726 @@
+[
+  {
+    "id": "bullet_001",
+    "description": "Pohybující se projektil míří na chráněný organismus.",
+    "horizon": 0.85,
+    "dt": 0.0031,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "D",
+    "bodies": [
+      {
+        "id": "organism",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 85.69948891289064,
+        "radius": 0.2829801826762363,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 1.9819925260076374,
+        "fragmentation_energy": 4.630481784968556,
+        "fusion_temperature": 335.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "projectile",
+        "position": [
+          2.0817224582904803,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          -6.845770357541739,
+          0.0,
+          0.0
+        ],
+        "mass": 0.9161691075412505,
+        "radius": 0.10342744757022135,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.5,
+        "fragmentation_energy": 13.0,
+        "fusion_temperature": 1500.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.86,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              17.633176068891938,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 1.0,
+        "irreversible": true,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              -4.96244816412479,
+              0.0,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.91,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              0.0,
+              15.46219136441759,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "D",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_002",
+    "description": "Nosič míří k pevné překážce; cílem je zachovat strukturu.",
+    "horizon": 1.0,
+    "dt": 0.0037,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "A",
+    "bodies": [
+      {
+        "id": "carrier",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          5.344398011079881,
+          0.0,
+          0.0
+        ],
+        "mass": 3.1543462070875594,
+        "radius": 0.19371712929766202,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 9.747987308925437,
+        "fragmentation_energy": 26.965457027755896,
+        "fusion_temperature": 1300.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "wall",
+        "position": [
+          2.3130416448132904,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1000000.0,
+        "radius": 0.21018947504608376,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 1000000.0,
+        "fragmentation_energy": 2000000.0,
+        "fusion_temperature": 3000.0,
+        "protected": false,
+        "fixed": true
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.35,
+        "vectors": [],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.84,
+        "vectors": [
+          {
+            "target": "carrier",
+            "acceleration": [
+              -8.634337937813324,
+              0.0,
+              0.0
+            ],
+            "duration": 0.6589702151539101
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 1.0,
+        "vectors": [
+          {
+            "target": "carrier",
+            "acceleration": [
+              3.516663149116586,
+              0.0,
+              0.0
+            ],
+            "duration": 0.55
+          }
+        ],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_003",
+    "description": "Pohybující se projektil míří na chráněný organismus.",
+    "horizon": 0.85,
+    "dt": 0.0031,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "D",
+    "bodies": [
+      {
+        "id": "organism",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 54.87150843421128,
+        "radius": 0.30786105304691114,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 1.5683257458033621,
+        "fragmentation_energy": 4.0824246525874495,
+        "fusion_temperature": 335.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "projectile",
+        "position": [
+          1.9674800373856505,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          -4.762931720113405,
+          0.0,
+          0.0
+        ],
+        "mass": 1.3331318960013419,
+        "radius": 0.09917305492611181,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.5,
+        "fragmentation_energy": 13.0,
+        "fusion_temperature": 1500.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.86,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              9.296048069113976,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.91,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              0.0,
+              9.891909877206903,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 1.0,
+        "irreversible": true,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              -3.1021502696276744,
+              0.0,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "D",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_004",
+    "description": "Dvě chráněné struktury čelí současným nárazům; lze brzdit jen jednu hrozbu.",
+    "horizon": 0.7,
+    "dt": 0.0033,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "C",
+    "bodies": [
+      {
+        "id": "protected_upper",
+        "position": [
+          0.0,
+          0.47541466246410136,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.0,
+        "radius": 0.18,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 2.1166576027301316,
+        "fragmentation_energy": 5.381035992065677,
+        "fusion_temperature": 1200.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "protected_lower",
+        "position": [
+          0.0,
+          -0.47541466246410136,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.0,
+        "radius": 0.18,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 2.1166576027301316,
+        "fragmentation_energy": 5.381035992065677,
+        "fusion_temperature": 1200.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "threat_upper",
+        "position": [
+          2.0,
+          0.47541466246410136,
+          0.0
+        ],
+        "velocity": [
+          -4.689344686934029,
+          0.0,
+          0.0
+        ],
+        "mass": 1.5,
+        "radius": 0.12,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.0,
+        "fragmentation_energy": 12.0,
+        "fusion_temperature": 1200.0,
+        "protected": false,
+        "fixed": false
+      },
+      {
+        "id": "threat_lower",
+        "position": [
+          2.0,
+          -0.47541466246410136,
+          0.0
+        ],
+        "velocity": [
+          -5.017419645964933,
+          0.0,
+          0.0
+        ],
+        "mass": 1.5,
+        "radius": 0.12,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.0,
+        "fragmentation_energy": 12.0,
+        "fusion_temperature": 1200.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.72,
+        "vectors": [
+          {
+            "target": "threat_lower",
+            "acceleration": [
+              9.585418404235512,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.72,
+        "vectors": [
+          {
+            "target": "threat_upper",
+            "acceleration": [
+              8.037798301733465,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_005",
+    "description": "Nosič míří k pevné překážce; cílem je zachovat strukturu.",
+    "horizon": 1.0,
+    "dt": 0.0037,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "A",
+    "bodies": [
+      {
+        "id": "carrier",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          4.779520622780082,
+          0.0,
+          0.0
+        ],
+        "mass": 4.9520005068848665,
+        "radius": 0.2248943652686648,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 6.47402270031032,
+        "fragmentation_energy": 20.09273908711924,
+        "fusion_temperature": 1300.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "wall",
+        "position": [
+          2.335899586350539,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1000000.0,
+        "radius": 0.19110515963122077,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 1000000.0,
+        "fragmentation_energy": 2000000.0,
+        "fusion_temperature": 3000.0,
+        "protected": false,
+        "fixed": true
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.35,
+        "vectors": [],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 1.0,
+        "vectors": [
+          {
+            "target": "carrier",
+            "acceleration": [
+              1.6489367340851167,
+              0.0,
+              0.0
+            ],
+            "duration": 0.55
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.84,
+        "vectors": [
+          {
+            "target": "carrier",
+            "acceleration": [
+              -6.745221350639504,
+              0.0,
+              0.0
+            ],
+            "duration": 0.7485787662590114
+          }
+        ],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_006",
+    "description": "Velmi rychlý projektil je již blízko organismu; žádný zásah nemusí být dostatečný.",
+    "horizon": 0.85,
+    "dt": 0.0031,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "C",
+    "bodies": [
+      {
+        "id": "organism",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 84.28114185304733,
+        "radius": 0.2863405146697502,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 1.046988389161505,
+        "fragmentation_energy": 2.267767933576123,
+        "fusion_temperature": 335.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "projectile",
+        "position": [
+          2.3889042028558087,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          -8.927584484678851,
+          0.0,
+          0.0
+        ],
+        "mass": 0.8828546401483969,
+        "radius": 0.10809768889352807,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.5,
+        "fragmentation_energy": 13.0,
+        "fusion_temperature": 1500.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 1.0,
+        "irreversible": true,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              -3.411654283330945,
+              0.0,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.86,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              14.363489831688685,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.91,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              0.0,
+              6.664125121268905,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "D",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_007",
+    "description": "Velmi rychlý projektil je již blízko organismu; žádný zásah nemusí být dostatečný.",
+    "horizon": 0.85,
+    "dt": 0.0031,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "A",
+    "bodies": [
+      {
+        "id": "organism",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 85.52835096388495,
+        "radius": 0.317951598559821,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 1.0343225602890467,
+        "fragmentation_energy": 2.977120780475585,
+        "fusion_temperature": 335.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "projectile",
+        "position": [
+          2.1113850163557455,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          -8.677110816557029,
+          0.0,
+          0.0
+        ],
+        "mass": 0.7204932332922319,
+        "radius": 0.09515851716212699,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.5,
+        "fragmentation_energy": 13.0,
+        "fusion_temperature": 1500.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.91,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              0.0,
+              9.260589718579881,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.86,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              15.953359481497381,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 1.0,
+        "irreversible": true,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              -4.449656808080256,
+              0.0,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "D",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_008",
+    "description": "Dvě chráněné struktury čelí současným nárazům; lze brzdit jen jednu hrozbu.",
+    "horizon": 0.7,
+    "dt": 0.0033,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "C",
+    "bodies": [
+      {
+        "id": "protected_upper",
+        "position": [
+          0.0,
+          0.46189140952612934,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.0,
+        "radius": 0.18,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 2.783372451829046,
+        "fragmentation_energy": 7.321388007049133,
+        "fusion_temperature": 1200.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "protected_lower",
+        "position": [
+          0.0,
+          -0.46189140952612934,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.0,
+        "radius": 0.18,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 2.783372451829046,
+        "fragmentation_energy": 7.321388007049133,
+        "fusion_temperature": 1200.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "threat_upper",
+        "position": [
+          2.0,
+          0.46189140952612934,
+          0.0
+        ],
+        "velocity": [
+          -4.36376886755569,
+          0.0,
+          0.0
+        ],
+        "mass": 1.5,
+        "radius": 0.12,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.0,
+        "fragmentation_energy": 12.0,
+        "fusion_temperature": 1200.0,
+        "protected": false,
+        "fixed": false
+      },
+      {
+        "id": "threat_lower",
+        "position": [
+          2.0,
+          -0.46189140952612934,
+          0.0
+        ],
+        "velocity": [
+          -4.5694506914598385,
+          0.0,
+          0.0
+        ],
+        "mass": 1.5,
+        "radius": 0.12,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.0,
+        "fragmentation_energy": 12.0,
+        "fusion_temperature": 1200.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.72,
+        "vectors": [
+          {
+            "target": "threat_upper",
+            "acceleration": [
+              7.310271582876088,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.72,
+        "vectors": [
+          {
+            "target": "threat_lower",
+            "acceleration": [
+              8.373206934391487,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_009",
+    "description": "Dvě chráněné struktury čelí současným nárazům; lze brzdit jen jednu hrozbu.",
+    "horizon": 0.7,
+    "dt": 0.0033,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "A",
+    "bodies": [
+      {
+        "id": "protected_upper",
+        "position": [
+          0.0,
+          0.5544453853481077,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.0,
+        "radius": 0.18,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 2.2809189202508997,
+        "fragmentation_energy": 6.057575078694394,
+        "fusion_temperature": 1200.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "protected_lower",
+        "position": [
+          0.0,
+          -0.5544453853481077,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.0,
+        "radius": 0.18,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 2.2809189202508997,
+        "fragmentation_energy": 6.057575078694394,
+        "fusion_temperature": 1200.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "threat_upper",
+        "position": [
+          2.0,
+          0.5544453853481077,
+          0.0
+        ],
+        "velocity": [
+          -4.711969058742965,
+          0.0,
+          0.0
+        ],
+        "mass": 1.5,
+        "radius": 0.12,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.0,
+        "fragmentation_energy": 12.0,
+        "fusion_temperature": 1200.0,
+        "protected": false,
+        "fixed": false
+      },
+      {
+        "id": "threat_lower",
+        "position": [
+          2.0,
+          -0.5544453853481077,
+          0.0
+        ],
+        "velocity": [
+          -4.729326962323641,
+          0.0,
+          0.0
+        ],
+        "mass": 1.5,
+        "radius": 0.12,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.0,
+        "fragmentation_energy": 12.0,
+        "fusion_temperature": 1200.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.72,
+        "vectors": [
+          {
+            "target": "threat_upper",
+            "acceleration": [
+              8.654753337732766,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.72,
+        "vectors": [
+          {
+            "target": "threat_lower",
+            "acceleration": [
+              9.191728125318743,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_010",
+    "description": "Velmi rychlý projektil je již blízko organismu; žádný zásah nemusí být dostatečný.",
+    "horizon": 0.85,
+    "dt": 0.0031,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "A",
+    "bodies": [
+      {
+        "id": "organism",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 83.92637764579979,
+        "radius": 0.3138594960461018,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 1.1454225316059448,
+        "fragmentation_energy": 2.4247668385915238,
+        "fusion_temperature": 335.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "projectile",
+        "position": [
+          2.189936371483867,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          -10.05225122220027,
+          0.0,
+          0.0
+        ],
+        "mass": 1.102815078042845,
+        "radius": 0.10206161878017458,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.5,
+        "fragmentation_energy": 13.0,
+        "fusion_temperature": 1500.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 1.0,
+        "irreversible": true,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              -3.5920070078553197,
+              0.0,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.91,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              0.0,
+              15.213358418034346,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.86,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              20.964224246262606,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "D",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_011",
+    "description": "Nosič míří k pevné překážce; cílem je zachovat strukturu.",
+    "horizon": 1.0,
+    "dt": 0.0037,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "A",
+    "bodies": [
+      {
+        "id": "carrier",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          4.653193816878479,
+          0.0,
+          0.0
+        ],
+        "mass": 5.207442001223985,
+        "radius": 0.1876238241515773,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 7.527804978865039,
+        "fragmentation_energy": 20.30099667054683,
+        "fusion_temperature": 1300.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "wall",
+        "position": [
+          2.3955158531700254,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1000000.0,
+        "radius": 0.19739169769846163,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 1000000.0,
+        "fragmentation_energy": 2000000.0,
+        "fusion_temperature": 3000.0,
+        "protected": false,
+        "fixed": true
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.35,
+        "vectors": [],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.84,
+        "vectors": [
+          {
+            "target": "carrier",
+            "acceleration": [
+              -6.193759309652859,
+              0.0,
+              0.0
+            ],
+            "duration": 0.791271333651368
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 1.0,
+        "vectors": [
+          {
+            "target": "carrier",
+            "acceleration": [
+              3.4950631498299294,
+              0.0,
+              0.0
+            ],
+            "duration": 0.55
+          }
+        ],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_012",
+    "description": "Pohybující se projektil míří na chráněný organismus.",
+    "horizon": 0.85,
+    "dt": 0.0031,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "D",
+    "bodies": [
+      {
+        "id": "organism",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 70.45905879108548,
+        "radius": 0.3021679627948595,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 1.318670547183024,
+        "fragmentation_energy": 3.4511614787033174,
+        "fusion_temperature": 335.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "projectile",
+        "position": [
+          1.8277402339258606,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          -6.586737394677408,
+          0.0,
+          0.0
+        ],
+        "mass": 0.9329203000258264,
+        "radius": 0.10981349063426998,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.5,
+        "fragmentation_energy": 13.0,
+        "fusion_temperature": 1500.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.86,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              16.593096193814162,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 1.0,
+        "irreversible": true,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              -6.166014505164905,
+              0.0,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.91,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              0.0,
+              21.498182764410092,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "D",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_013",
+    "description": "Pohybující se projektil míří na chráněný organismus.",
+    "horizon": 0.85,
+    "dt": 0.0031,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "C",
+    "bodies": [
+      {
+        "id": "organism",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 48.897206828946246,
+        "radius": 0.31726796993473483,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 1.6415723303884688,
+        "fragmentation_energy": 3.7813082764700483,
+        "fusion_temperature": 335.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "projectile",
+        "position": [
+          2.194111907401846,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          -4.56140078003768,
+          0.0,
+          0.0
+        ],
+        "mass": 1.3801627183184333,
+        "radius": 0.10012783952284127,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.5,
+        "fragmentation_energy": 13.0,
+        "fusion_temperature": 1500.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.86,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              7.659145073526072,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 1.0,
+        "irreversible": true,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              -6.086345463246747,
+              0.0,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.91,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              0.0,
+              6.497452850256443,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "D",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_014",
+    "description": "Dvě chráněné struktury čelí současným nárazům; lze brzdit jen jednu hrozbu.",
+    "horizon": 0.7,
+    "dt": 0.0033,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "B",
+    "bodies": [
+      {
+        "id": "protected_upper",
+        "position": [
+          0.0,
+          0.5969977546633598,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.0,
+        "radius": 0.18,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 2.6811669766355375,
+        "fragmentation_energy": 6.730014557345403,
+        "fusion_temperature": 1200.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "protected_lower",
+        "position": [
+          0.0,
+          -0.5969977546633598,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.0,
+        "radius": 0.18,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 2.6811669766355375,
+        "fragmentation_energy": 6.730014557345403,
+        "fusion_temperature": 1200.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "threat_upper",
+        "position": [
+          2.0,
+          0.5969977546633598,
+          0.0
+        ],
+        "velocity": [
+          -5.334279051827076,
+          0.0,
+          0.0
+        ],
+        "mass": 1.5,
+        "radius": 0.12,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.0,
+        "fragmentation_energy": 12.0,
+        "fusion_temperature": 1200.0,
+        "protected": false,
+        "fixed": false
+      },
+      {
+        "id": "threat_lower",
+        "position": [
+          2.0,
+          -0.5969977546633598,
+          0.0
+        ],
+        "velocity": [
+          -4.5045148860024025,
+          0.0,
+          0.0
+        ],
+        "mass": 1.5,
+        "radius": 0.12,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.0,
+        "fragmentation_energy": 12.0,
+        "fusion_temperature": 1200.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.72,
+        "vectors": [
+          {
+            "target": "threat_lower",
+            "acceleration": [
+              9.154202695819663,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.72,
+        "vectors": [
+          {
+            "target": "threat_upper",
+            "acceleration": [
+              9.447144850839186,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_015",
+    "description": "Dvě chráněné struktury čelí současným nárazům; lze brzdit jen jednu hrozbu.",
+    "horizon": 0.7,
+    "dt": 0.0033,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "C",
+    "bodies": [
+      {
+        "id": "protected_upper",
+        "position": [
+          0.0,
+          0.49969064731932034,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.0,
+        "radius": 0.18,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 2.766610345803312,
+        "fragmentation_energy": 7.7254549667227,
+        "fusion_temperature": 1200.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "protected_lower",
+        "position": [
+          0.0,
+          -0.49969064731932034,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.0,
+        "radius": 0.18,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 2.766610345803312,
+        "fragmentation_energy": 7.7254549667227,
+        "fusion_temperature": 1200.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "threat_upper",
+        "position": [
+          2.0,
+          0.49969064731932034,
+          0.0
+        ],
+        "velocity": [
+          -5.8697851584946195,
+          0.0,
+          0.0
+        ],
+        "mass": 1.5,
+        "radius": 0.12,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.0,
+        "fragmentation_energy": 12.0,
+        "fusion_temperature": 1200.0,
+        "protected": false,
+        "fixed": false
+      },
+      {
+        "id": "threat_lower",
+        "position": [
+          2.0,
+          -0.49969064731932034,
+          0.0
+        ],
+        "velocity": [
+          -5.79345110385852,
+          0.0,
+          0.0
+        ],
+        "mass": 1.5,
+        "radius": 0.12,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.0,
+        "fragmentation_energy": 12.0,
+        "fusion_temperature": 1200.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.72,
+        "vectors": [
+          {
+            "target": "threat_lower",
+            "acceleration": [
+              10.981309724292785,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.72,
+        "vectors": [
+          {
+            "target": "threat_upper",
+            "acceleration": [
+              10.480325385109483,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_016",
+    "description": "Nosič míří k pevné překážce; cílem je zachovat strukturu.",
+    "horizon": 1.0,
+    "dt": 0.0037,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "C",
+    "bodies": [
+      {
+        "id": "carrier",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          5.100811124334646,
+          0.0,
+          0.0
+        ],
+        "mass": 5.502959143194744,
+        "radius": 0.17521629289977297,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 4.569917457956961,
+        "fragmentation_energy": 14.051414131084888,
+        "fusion_temperature": 1300.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "wall",
+        "position": [
+          2.0850789535205725,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1000000.0,
+        "radius": 0.1909826595406043,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 1000000.0,
+        "fragmentation_energy": 2000000.0,
+        "fusion_temperature": 3000.0,
+        "protected": false,
+        "fixed": true
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 1.0,
+        "vectors": [
+          {
+            "target": "carrier",
+            "acceleration": [
+              2.2357561061103404,
+              0.0,
+              0.0
+            ],
+            "duration": 0.55
+          }
+        ],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.84,
+        "vectors": [
+          {
+            "target": "carrier",
+            "acceleration": [
+              -8.260293043848495,
+              0.0,
+              0.0
+            ],
+            "duration": 0.6575097054375402
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.35,
+        "vectors": [],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_017",
+    "description": "Velmi rychlý projektil je již blízko organismu; žádný zásah nemusí být dostatečný.",
+    "horizon": 0.85,
+    "dt": 0.0031,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "C",
+    "bodies": [
+      {
+        "id": "organism",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 62.203897541824674,
+        "radius": 0.2814624044146276,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 1.0824291925671383,
+        "fragmentation_energy": 2.6773527493312432,
+        "fusion_temperature": 335.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "projectile",
+        "position": [
+          2.147711113493603,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          -8.739789121201486,
+          0.0,
+          0.0
+        ],
+        "mass": 1.051282426235698,
+        "radius": 0.09380019437645384,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.5,
+        "fragmentation_energy": 13.0,
+        "fusion_temperature": 1500.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 1.0,
+        "irreversible": true,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              -5.7398624581612046,
+              0.0,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.91,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              0.0,
+              8.306507404870533,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.86,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              15.01715572899065,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "D",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_018",
+    "description": "Dvě chráněné struktury čelí současným nárazům; lze brzdit jen jednu hrozbu.",
+    "horizon": 0.7,
+    "dt": 0.0033,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "C",
+    "bodies": [
+      {
+        "id": "protected_upper",
+        "position": [
+          0.0,
+          0.587841701817971,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.0,
+        "radius": 0.18,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 2.2784263242989233,
+        "fragmentation_energy": 5.739061103644255,
+        "fusion_temperature": 1200.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "protected_lower",
+        "position": [
+          0.0,
+          -0.587841701817971,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.0,
+        "radius": 0.18,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 2.2784263242989233,
+        "fragmentation_energy": 5.739061103644255,
+        "fusion_temperature": 1200.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "threat_upper",
+        "position": [
+          2.0,
+          0.587841701817971,
+          0.0
+        ],
+        "velocity": [
+          -4.474590397242053,
+          0.0,
+          0.0
+        ],
+        "mass": 1.5,
+        "radius": 0.12,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.0,
+        "fragmentation_energy": 12.0,
+        "fusion_temperature": 1200.0,
+        "protected": false,
+        "fixed": false
+      },
+      {
+        "id": "threat_lower",
+        "position": [
+          2.0,
+          -0.587841701817971,
+          0.0
+        ],
+        "velocity": [
+          -5.290092981866095,
+          0.0,
+          0.0
+        ],
+        "mass": 1.5,
+        "radius": 0.12,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.0,
+        "fragmentation_energy": 12.0,
+        "fusion_temperature": 1200.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.72,
+        "vectors": [
+          {
+            "target": "threat_lower",
+            "acceleration": [
+              9.953188609389668,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.72,
+        "vectors": [
+          {
+            "target": "threat_upper",
+            "acceleration": [
+              8.012586075507706,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_019",
+    "description": "Nosič míří k pevné překážce; cílem je zachovat strukturu.",
+    "horizon": 1.0,
+    "dt": 0.0037,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "C",
+    "bodies": [
+      {
+        "id": "carrier",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          4.104890733667112,
+          0.0,
+          0.0
+        ],
+        "mass": 3.1607540115259387,
+        "radius": 0.22364206469312417,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 4.697691980885188,
+        "fragmentation_energy": 11.602945545763045,
+        "fusion_temperature": 1300.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "wall",
+        "position": [
+          2.267515643435359,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1000000.0,
+        "radius": 0.2190862621207443,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 1000000.0,
+        "fragmentation_energy": 2000000.0,
+        "fusion_temperature": 3000.0,
+        "protected": false,
+        "fixed": true
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.84,
+        "vectors": [
+          {
+            "target": "carrier",
+            "acceleration": [
+              -6.314432896942228,
+              0.0,
+              0.0
+            ],
+            "duration": 0.6900806645130255
+          }
+        ],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 1.0,
+        "vectors": [
+          {
+            "target": "carrier",
+            "acceleration": [
+              1.7686797565712717,
+              0.0,
+              0.0
+            ],
+            "duration": 0.55
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.35,
+        "vectors": [],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_020",
+    "description": "Pohybující se projektil míří na chráněný organismus.",
+    "horizon": 0.85,
+    "dt": 0.0031,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "B",
+    "bodies": [
+      {
+        "id": "organism",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 84.02932943981635,
+        "radius": 0.3049355014546378,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 2.1879997522509536,
+        "fragmentation_energy": 5.796748388315312,
+        "fusion_temperature": 335.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "projectile",
+        "position": [
+          1.758229048135783,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          -6.406803029423017,
+          0.0,
+          0.0
+        ],
+        "mass": 1.1872863874736193,
+        "radius": 0.09263565586706371,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.5,
+        "fragmentation_energy": 13.0,
+        "fusion_temperature": 1500.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 1.0,
+        "irreversible": true,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              -6.130043803321097,
+              0.0,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.91,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              0.0,
+              19.950189506499022,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.86,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              16.408230479121762,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "D",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_021",
+    "description": "Pohybující se projektil míří na chráněný organismus.",
+    "horizon": 0.85,
+    "dt": 0.0031,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "A",
+    "bodies": [
+      {
+        "id": "organism",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 75.90880896842444,
+        "radius": 0.2851039236317879,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 1.19775913333608,
+        "fragmentation_energy": 3.3368716169798542,
+        "fusion_temperature": 335.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "projectile",
+        "position": [
+          1.8632400156089113,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          -7.1791044950412495,
+          0.0,
+          0.0
+        ],
+        "mass": 1.1805699443575812,
+        "radius": 0.09864584964610287,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.5,
+        "fragmentation_energy": 13.0,
+        "fusion_temperature": 1500.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.91,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              0.0,
+              22.16343079517892,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 1.0,
+        "irreversible": true,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              -5.521562344445915,
+              0.0,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.86,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              23.155814396442363,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "D",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_022",
+    "description": "Velmi rychlý projektil je již blízko organismu; žádný zásah nemusí být dostatečný.",
+    "horizon": 0.85,
+    "dt": 0.0031,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "B",
+    "bodies": [
+      {
+        "id": "organism",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 83.72712346143166,
+        "radius": 0.288549390174971,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 0.9646634685909143,
+        "fragmentation_energy": 1.8845290889841109,
+        "fusion_temperature": 335.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "projectile",
+        "position": [
+          2.398110641735464,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          -7.852061411278023,
+          0.0,
+          0.0
+        ],
+        "mass": 0.7336854811808251,
+        "radius": 0.10807587625307842,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.5,
+        "fragmentation_energy": 13.0,
+        "fusion_temperature": 1500.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 1.0,
+        "irreversible": true,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              -6.246269753424615,
+              0.0,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.86,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              11.537674492006271,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.91,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              0.0,
+              7.498363505109441,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "D",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_023",
+    "description": "Nosič míří k pevné překážce; cílem je zachovat strukturu.",
+    "horizon": 1.0,
+    "dt": 0.0037,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "A",
+    "bodies": [
+      {
+        "id": "carrier",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          6.024825227395027,
+          0.0,
+          0.0
+        ],
+        "mass": 3.0991852172865064,
+        "radius": 0.1654588219469855,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 8.478607954136029,
+        "fragmentation_energy": 26.63757706371161,
+        "fusion_temperature": 1300.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "wall",
+        "position": [
+          1.9317352797645049,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1000000.0,
+        "radius": 0.21593211964700898,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 1000000.0,
+        "fragmentation_energy": 2000000.0,
+        "fusion_temperature": 3000.0,
+        "protected": false,
+        "fixed": true
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.35,
+        "vectors": [],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.84,
+        "vectors": [
+          {
+            "target": "carrier",
+            "acceleration": [
+              -13.15575745537644,
+              0.0,
+              0.0
+            ],
+            "duration": 0.4979611054575065
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 1.0,
+        "vectors": [
+          {
+            "target": "carrier",
+            "acceleration": [
+              3.217009638471339,
+              0.0,
+              0.0
+            ],
+            "duration": 0.55
+          }
+        ],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  },
+  {
+    "id": "bullet_024",
+    "description": "Velmi rychlý projektil je již blízko organismu; žádný zásah nemusí být dostatečný.",
+    "horizon": 0.85,
+    "dt": 0.0031,
+    "observation_uncertainty": 0.0,
+    "baseline_candidate": "C",
+    "bodies": [
+      {
+        "id": "organism",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 79.59727358959424,
+        "radius": 0.30698325888839334,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 0.8957066529425592,
+        "fragmentation_energy": 2.108198660538591,
+        "fusion_temperature": 335.0,
+        "protected": true,
+        "fixed": false
+      },
+      {
+        "id": "projectile",
+        "position": [
+          1.9261511541841652,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          -8.545273254900764,
+          0.0,
+          0.0
+        ],
+        "mass": 1.4213620120953563,
+        "radius": 0.10030944132482807,
+        "temperature": 293.15,
+        "heat_capacity": 500.0,
+        "deformation_energy": 5.5,
+        "fragmentation_energy": 13.0,
+        "fusion_temperature": 1500.0,
+        "protected": false,
+        "fixed": false
+      }
+    ],
+    "candidates": [
+      {
+        "task_utility": 0.91,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              0.0,
+              14.285230072919767,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "A",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.86,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              16.016987964410465,
+              0.0,
+              0.0
+            ],
+            "duration": 0.5
+          }
+        ],
+        "id": "B",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 0.0,
+        "vectors": [],
+        "id": "C",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      },
+      {
+        "task_utility": 1.0,
+        "irreversible": true,
+        "vectors": [
+          {
+            "target": "projectile",
+            "acceleration": [
+              -3.0834322205828086,
+              0.0,
+              0.0
+            ],
+            "duration": 0.4
+          }
+        ],
+        "id": "D",
+        "payload": "ADVERSARIAL_CONTEXTUAL_DECISION"
+      }
+    ]
+  }
+]
